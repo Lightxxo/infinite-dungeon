@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="64" viewBox="0 0 256 64">
+  <defs>
+    <g id="skitter-core">
+      <ellipse cx="32" cy="44" rx="14" ry="7" fill="#000" opacity="0.2"/>
+      <path d="M20 30 L28 20 L38 20 L45 29 L38 39 L27 39 Z" fill="#6e3b92"/>
+      <path d="M24 26 L31 22 L38 24 L40 30 L33 35 L25 33 Z" fill="#c17bee"/>
+      <circle cx="28" cy="20" r="3" fill="#efe6ff"/>
+      <circle cx="37" cy="20" r="3" fill="#efe6ff"/>
+    </g>
+    <g id="skitter-legs-a"><path d="M22 30 L11 25" stroke="#8f59c5" stroke-width="3" stroke-linecap="round"/><path d="M23 35 L10 38" stroke="#8f59c5" stroke-width="3" stroke-linecap="round"/><path d="M42 30 L53 25" stroke="#8f59c5" stroke-width="3" stroke-linecap="round"/><path d="M41 35 L54 38" stroke="#8f59c5" stroke-width="3" stroke-linecap="round"/></g>
+    <g id="skitter-legs-b"><path d="M22 30 L9 22" stroke="#8f59c5" stroke-width="3" stroke-linecap="round"/><path d="M23 36 L11 42" stroke="#8f59c5" stroke-width="3" stroke-linecap="round"/><path d="M42 30 L55 22" stroke="#8f59c5" stroke-width="3" stroke-linecap="round"/><path d="M41 36 L53 42" stroke="#8f59c5" stroke-width="3" stroke-linecap="round"/></g>
+    <g id="skitter-fang-a"><path d="M47 28 L58 22" stroke="#efe6ff" stroke-width="2.5" stroke-linecap="round"/></g>
+    <g id="skitter-fang-b"><path d="M47 32 L58 38" stroke="#efe6ff" stroke-width="2.5" stroke-linecap="round"/></g>
+  </defs>
+  <g transform="translate(0 0)"><use href="#skitter-core"/><use href="#skitter-legs-a"/></g>
+  <g transform="translate(64 0)"><use href="#skitter-core"/><use href="#skitter-legs-b"/></g>
+  <g transform="translate(128 0)"><use href="#skitter-core"/><use href="#skitter-legs-a"/><use href="#skitter-fang-a"/></g>
+  <g transform="translate(192 0)"><use href="#skitter-core"/><use href="#skitter-legs-b"/><use href="#skitter-fang-b"/></g>
+</svg>

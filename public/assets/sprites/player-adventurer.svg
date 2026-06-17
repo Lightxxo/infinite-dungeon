@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="576" height="64" viewBox="0 0 576 64">
+  <defs>
+    <g id="player-core">
+      <ellipse cx="32" cy="47" rx="14" ry="7" fill="#000" opacity="0.2"/>
+      <path d="M22 24 L32 18 L42 24 L42 38 L32 43 L22 38 Z" fill="#415783"/>
+      <path d="M24 24 L32 20 L40 24 L40 33 L32 37 L24 33 Z" fill="#83a0d8" opacity="0.72"/>
+      <circle cx="32" cy="18" r="8" fill="#e2c8a6"/>
+      <path d="M25 16 C27 11, 37 11, 39 16 L38 20 L26 20 Z" fill="#d9e3f5"/>
+      <path d="M29 13 L35 12 L38 16 L34 20 L29 19 L27 16 Z" fill="#f6fbff"/>
+    </g>
+    <g id="player-legs-idle-a">
+      <path d="M26 39 L22 48 L27 51 L31 42 Z" fill="#3f3231"/>
+      <path d="M38 39 L33 42 L37 51 L42 48 Z" fill="#3f3231"/>
+    </g>
+    <g id="player-legs-idle-b">
+      <path d="M25 39 L21 47 L27 51 L31 42 Z" fill="#3f3231"/>
+      <path d="M39 39 L34 42 L38 50 L43 47 Z" fill="#3f3231"/>
+    </g>
+    <g id="player-legs-step-left">
+      <path d="M24 39 L19 46 L24 52 L31 42 Z" fill="#3f3231"/>
+      <path d="M39 39 L35 42 L40 49 L45 46 Z" fill="#3f3231"/>
+    </g>
+    <g id="player-legs-step-right">
+      <path d="M26 39 L22 46 L28 51 L31 42 Z" fill="#3f3231"/>
+      <path d="M38 39 L32 42 L37 52 L43 48 Z" fill="#3f3231"/>
+    </g>
+    <g id="player-arms-idle">
+      <path d="M22 24 L18 31 L22 34 L27 26 Z" fill="#e2c8a6"/>
+      <path d="M42 24 L46 31 L42 34 L37 26 Z" fill="#e2c8a6"/>
+    </g>
+    <g id="player-arms-walk-left">
+      <path d="M22 23 L17 32 L21 35 L27 26 Z" fill="#e2c8a6"/>
+      <path d="M42 25 L47 30 L43 34 L37 27 Z" fill="#e2c8a6"/>
+    </g>
+    <g id="player-arms-walk-right">
+      <path d="M22 25 L18 30 L22 34 L27 27 Z" fill="#e2c8a6"/>
+      <path d="M42 22 L47 30 L43 34 L37 25 Z" fill="#e2c8a6"/>
+    </g>
+    <g id="player-arms-attack-1">
+      <path d="M21 22 L16 17 L20 13 L27 24 Z" fill="#e2c8a6"/>
+      <path d="M42 22 L48 28 L44 33 L37 25 Z" fill="#e2c8a6"/>
+    </g>
+    <g id="player-arms-attack-2">
+      <path d="M20 23 L16 18 L20 15 L27 24 Z" fill="#e2c8a6"/>
+      <path d="M43 20 L49 24 L46 31 L37 24 Z" fill="#e2c8a6"/>
+    </g>
+    <g id="player-arms-attack-3">
+      <path d="M20 24 L17 20 L21 17 L27 25 Z" fill="#e2c8a6"/>
+      <path d="M42 22 L48 27 L44 33 L37 26 Z" fill="#e2c8a6"/>
+    </g>
+    <g id="player-weapon-idle">
+      <path d="M43 27 L55 21 L56 24 L44 31 Z" fill="#f6fbff"/>
+      <path d="M39 27 L44 31 L42 34 L36 29 Z" fill="#7a5638"/>
+    </g>
+    <g id="player-weapon-swing-1">
+      <path d="M42 24 L57 16 L58 20 L44 29 Z" fill="#f8fcff"/>
+      <path d="M40 26 L45 30 L43 33 L37 28 Z" fill="#7a5638"/>
+    </g>
+    <g id="player-weapon-swing-2">
+      <path d="M44 26 L58 10 L61 13 L48 30 Z" fill="#f8fcff"/>
+      <path d="M40 26 L45 30 L43 33 L37 28 Z" fill="#7a5638"/>
+    </g>
+    <g id="player-weapon-swing-3">
+      <path d="M43 29 L57 24 L58 28 L45 34 Z" fill="#f8fcff"/>
+      <path d="M40 27 L45 31 L43 34 L37 29 Z" fill="#7a5638"/>
+    </g>
+    <g id="player-slash-1">
+      <path d="M47 14 C54 8, 60 10, 61 18" fill="none" stroke="#b8ddff" stroke-width="3" stroke-linecap="round" opacity="0.55"/>
+    </g>
+    <g id="player-slash-2">
+      <path d="M48 11 C56 7, 61 10, 63 18" fill="none" stroke="#b8ddff" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+    </g>
+  </defs>
+
+  <g transform="translate(0 0)">
+    <use href="#player-core"/>
+    <use href="#player-legs-idle-a"/>
+    <use href="#player-arms-idle"/>
+    <use href="#player-weapon-idle"/>
+  </g>
+  <g transform="translate(64 0)">
+    <use href="#player-core"/>
+    <use href="#player-legs-idle-b"/>
+    <use href="#player-arms-idle"/>
+    <use href="#player-weapon-idle"/>
+  </g>
+  <g transform="translate(128 0)">
+    <use href="#player-core"/>
+    <use href="#player-legs-step-left"/>
+    <use href="#player-arms-walk-left"/>
+    <use href="#player-weapon-idle"/>
+  </g>
+  <g transform="translate(192 0)">
+    <use href="#player-core"/>
+    <use href="#player-legs-idle-a"/>
+    <use href="#player-arms-walk-right"/>
+    <use href="#player-weapon-idle"/>
+  </g>
+  <g transform="translate(256 0)">
+    <use href="#player-core"/>
+    <use href="#player-legs-step-right"/>
+    <use href="#player-arms-walk-right"/>
+    <use href="#player-weapon-idle"/>
+  </g>
+  <g transform="translate(320 0)">
+    <use href="#player-core"/>
+    <use href="#player-legs-idle-b"/>
+    <use href="#player-arms-walk-left"/>
+    <use href="#player-weapon-idle"/>
+  </g>
+  <g transform="translate(384 0)">
+    <use href="#player-core"/>
+    <use href="#player-legs-idle-a"/>
+    <use href="#player-arms-attack-1"/>
+    <use href="#player-weapon-swing-1"/>
+    <use href="#player-slash-1"/>
+  </g>
+  <g transform="translate(448 0)">
+    <use href="#player-core"/>
+    <use href="#player-legs-idle-a"/>
+    <use href="#player-arms-attack-2"/>
+    <use href="#player-weapon-swing-2"/>
+    <use href="#player-slash-2"/>
+  </g>
+  <g transform="translate(512 0)">
+    <use href="#player-core"/>
+    <use href="#player-legs-idle-a"/>
+    <use href="#player-arms-attack-3"/>
+    <use href="#player-weapon-swing-3"/>
+  </g>
+</svg>

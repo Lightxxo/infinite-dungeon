@@ -1,0 +1,73 @@
+import type { FloorTemplate } from '../core/types';
+
+export const floorTemplates: FloorTemplate[] = [
+  {
+    id: 'ember-crossroads',
+    name: 'Ember Crossroads',
+    biome: 'Ashfall Halls',
+    accentColor: '#402428',
+    playerStart: { x: 140, y: 480 },
+    exit: { x: 1450, y: 470 },
+    obstacles: [
+      { x: 450, y: 220, width: 120, height: 220 },
+      { x: 440, y: 560, width: 140, height: 180 },
+      { x: 900, y: 160, width: 180, height: 140 },
+      { x: 920, y: 540, width: 190, height: 160 },
+    ],
+    spawns: [
+      { x: 340, y: 200 },
+      { x: 310, y: 720 },
+      { x: 710, y: 480 },
+      { x: 1250, y: 260 },
+      { x: 1260, y: 690 },
+      { x: 1450, y: 480 },
+    ],
+  },
+  {
+    id: 'shattered-sanctum',
+    name: 'Shattered Sanctum',
+    biome: 'Sanctum Ruins',
+    accentColor: '#22323d',
+    playerStart: { x: 180, y: 180 },
+    exit: { x: 1420, y: 780 },
+    obstacles: [
+      { x: 270, y: 420, width: 260, height: 120 },
+      { x: 620, y: 160, width: 180, height: 220 },
+      { x: 650, y: 590, width: 180, height: 220 },
+      { x: 1080, y: 380, width: 220, height: 160 },
+    ],
+    spawns: [
+      { x: 300, y: 760 },
+      { x: 540, y: 220 },
+      { x: 520, y: 760 },
+      { x: 930, y: 160 },
+      { x: 1030, y: 760 },
+      { x: 1310, y: 210 },
+      { x: 1340, y: 640 },
+    ],
+  },
+  {
+    id: 'wound-garden',
+    name: 'Wound Garden',
+    biome: 'Blight Garden',
+    accentColor: '#2b3824',
+    playerStart: { x: 810, y: 120 },
+    exit: { x: 810, y: 840 },
+    obstacles: [
+      { x: 300, y: 220, width: 180, height: 160 },
+      { x: 1120, y: 220, width: 180, height: 160 },
+      { x: 300, y: 580, width: 180, height: 160 },
+      { x: 1120, y: 580, width: 180, height: 160 },
+      { x: 670, y: 360, width: 260, height: 240 },
+    ],
+    spawns: [
+      { x: 180, y: 180 },
+      { x: 1430, y: 180 },
+      { x: 160, y: 770 },
+      { x: 1440, y: 770 },
+      { x: 420, y: 460 },
+      { x: 1210, y: 460 },
+      { x: 810, y: 760 },
+    ],
+  },
+];

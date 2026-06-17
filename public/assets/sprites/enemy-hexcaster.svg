@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="64" viewBox="0 0 256 64">
+  <defs>
+    <g id="hexcaster-core">
+      <ellipse cx="32" cy="47" rx="15" ry="8" fill="#000" opacity="0.22"/>
+      <path d="M19 25 L32 17 L45 25 L43 42 L32 48 L21 42 Z" fill="#1d463f"/>
+      <path d="M24 23 L32 19 L40 23 L39 31 L32 35 L25 31 Z" fill="#68d6b9"/>
+      <circle cx="32" cy="18" r="8" fill="#c4d7d3"/>
+      <path d="M24 13 L31 10 L40 13 L38 19 L25 19 Z" fill="#edf8f6"/>
+    </g>
+    <g id="hexcaster-legs-a"><path d="M25 41 L21 49 L26 52 L31 43 Z" fill="#263738"/><path d="M39 41 L33 43 L37 52 L43 49 Z" fill="#263738"/></g>
+    <g id="hexcaster-legs-b"><path d="M24 40 L20 48 L26 52 L31 43 Z" fill="#263738"/><path d="M40 41 L34 43 L38 51 L43 48 Z" fill="#263738"/></g>
+    <g id="hexcaster-arms-idle"><path d="M21 24 L16 33 L21 36 L27 26 Z" fill="#c4d7d3"/><path d="M43 24 L48 33 L43 36 L37 26 Z" fill="#c4d7d3"/></g>
+    <g id="hexcaster-arms-cast-a"><path d="M18 22 L13 17 L18 13 L25 23 Z" fill="#c4d7d3"/><path d="M45 22 L51 17 L54 23 L38 32 Z" fill="#7ef2d1" opacity="0.9"/></g>
+    <g id="hexcaster-arms-cast-b"><path d="M18 22 L13 17 L18 13 L25 23 Z" fill="#c4d7d3"/><path d="M45 22 L52 17 L55 23 L38 32 Z" fill="#7ef2d1" opacity="0.95"/></g>
+    <g id="hexcaster-orb-small"><circle cx="50" cy="18" r="3" fill="#7ef2d1" opacity="0.75"/></g>
+    <g id="hexcaster-orb-medium"><circle cx="52" cy="18" r="4" fill="#7ef2d1" opacity="0.9"/></g>
+    <g id="hexcaster-orb-large"><circle cx="56" cy="18" r="8" fill="#7ef2d1" opacity="0.45"/><circle cx="56" cy="18" r="4" fill="#f1fffb"/></g>
+  </defs>
+  <g transform="translate(0 0)"><use href="#hexcaster-core"/><use href="#hexcaster-legs-a"/><use href="#hexcaster-arms-idle"/><use href="#hexcaster-orb-small"/></g>
+  <g transform="translate(64 0)"><use href="#hexcaster-core"/><use href="#hexcaster-legs-b"/><use href="#hexcaster-arms-idle"/><use href="#hexcaster-orb-medium"/></g>
+  <g transform="translate(128 0)"><use href="#hexcaster-core"/><use href="#hexcaster-legs-a"/><use href="#hexcaster-arms-cast-a"/><circle cx="184" cy="18" r="6" fill="#7ef2d1" opacity="0.7"/></g>
+  <g transform="translate(192 0)"><use href="#hexcaster-core"/><use href="#hexcaster-legs-a"/><use href="#hexcaster-arms-cast-b"/><use href="#hexcaster-orb-large"/></g>
+</svg>

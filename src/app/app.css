@@ -1,0 +1,486 @@
+:root {
+  color-scheme: dark;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: #060910;
+  color: #edf1f8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+  width: 100%;
+}
+
+body {
+  background:
+    radial-gradient(circle at top, rgba(126, 242, 209, 0.08), transparent 30%),
+    radial-gradient(circle at bottom, rgba(255, 122, 66, 0.08), transparent 34%),
+    #05080f;
+}
+
+button {
+  font: inherit;
+}
+
+.app-shell {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+}
+
+.game-frame {
+  position: relative;
+  width: min(1440px, 100vw - 32px);
+  height: min(860px, calc(100vh - 32px));
+  border-radius: 28px;
+  overflow: hidden;
+  background: #080c15;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.48);
+}
+
+.game-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.hud-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 16px;
+}
+
+.hud-top-row,
+.hud-bottom-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.status-card,
+.loot-card,
+.hotbar-card,
+.meta-card {
+  pointer-events: auto;
+  background: rgba(7, 10, 18, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  border-radius: 18px;
+  padding: 14px;
+}
+
+.status-card {
+  min-width: min(540px, 100%);
+}
+
+.status-headline,
+.status-readout,
+.top-actions,
+.item-header,
+.item-actions,
+.modal-header,
+.modal-footer,
+.campfire-layout,
+.inventory-layout,
+.meta-column,
+.skill-tree-summary,
+.mobile-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.status-headline,
+.status-readout,
+.skill-tree-summary {
+  justify-content: space-between;
+  align-items: center;
+}
+
+.status-readout,
+.meta-column {
+  color: #c0cada;
+  font-size: 0.92rem;
+}
+
+.status-card .meter {
+  margin-top: 10px;
+  height: 12px;
+  width: 100%;
+  border-radius: 999px;
+  overflow: hidden;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.meter span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+}
+
+.hp-meter span {
+  background: linear-gradient(90deg, #ff5b78, #ff8b79);
+}
+
+.xp-meter span {
+  background: linear-gradient(90deg, #5a7eff, #7ff1de);
+}
+
+.top-actions,
+.item-actions,
+.modal-footer,
+.mobile-actions {
+  flex-wrap: wrap;
+}
+
+.top-actions,
+.hotbar-card,
+.mobile-controls {
+  pointer-events: auto;
+}
+
+.action-button,
+.tiny-button,
+.skill-button,
+.touch-skill,
+.icon-button {
+  border: 0;
+  border-radius: 14px;
+  background: linear-gradient(180deg, #f2cd77, #c48a31);
+  color: #1f1404;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 10px 14px;
+}
+
+.action-button.subtle,
+.tiny-button.subtle,
+.icon-button,
+.touch-skill.utility {
+  background: rgba(255, 255, 255, 0.1);
+  color: #edf1f8;
+}
+
+.hotbar-card {
+  display: flex;
+  gap: 12px;
+}
+
+.skill-button {
+  min-width: 110px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.skill-button span,
+.muted,
+.small-copy {
+  color: #a7b2c5;
+  font-size: 0.85rem;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  color: #8f9db5;
+  margin: 0 0 8px;
+}
+
+.loot-line {
+  font-weight: 600;
+}
+
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: rgba(2, 4, 9, 0.76);
+  padding: 20px;
+  z-index: 20;
+}
+
+.modal-card {
+  width: min(1120px, 100%);
+  max-height: calc(100vh - 40px);
+  overflow: auto;
+  border-radius: 26px;
+  background: linear-gradient(180deg, rgba(14, 18, 30, 0.96), rgba(8, 11, 20, 0.98));
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 28px 80px rgba(0, 0, 0, 0.58);
+}
+
+.modal-header,
+.modal-footer,
+.modal-body {
+  padding: 18px 22px;
+}
+
+.modal-header,
+.modal-footer {
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.modal-footer {
+  border-bottom: 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.modal-header h2 {
+  margin: 4px 0 0;
+}
+
+.inventory-layout,
+.campfire-layout {
+  align-items: flex-start;
+}
+
+.inventory-layout {
+  flex-direction: column;
+}
+
+.campfire-layout,
+.equipment-grid {
+  display: grid;
+  gap: 16px;
+}
+
+.campfire-layout {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.equipment-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.item-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 12px;
+}
+
+.compact-list {
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.item-card,
+.equipment-slot,
+.empty-state {
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.03);
+  padding: 14px;
+}
+
+.compact-card {
+  padding: 12px;
+}
+
+.slot-label {
+  display: block;
+  margin-bottom: 8px;
+  text-transform: capitalize;
+  color: #90a0b9;
+}
+
+.item-header {
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.item-stats {
+  display: grid;
+  gap: 4px;
+  margin: 10px 0;
+  color: #d9dfeb;
+  font-size: 0.92rem;
+}
+
+.skill-tree-board {
+  position: relative;
+  min-height: 660px;
+  border-radius: 22px;
+  background:
+    radial-gradient(circle at top, rgba(255, 207, 114, 0.08), transparent 28%),
+    rgba(255, 255, 255, 0.03);
+  overflow: auto;
+}
+
+.skill-tree-lines {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.skill-node {
+  position: absolute;
+  width: 180px;
+  min-height: 88px;
+  padding: 12px;
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(16, 20, 34, 0.9);
+  color: #edf1f8;
+  text-align: left;
+  cursor: pointer;
+}
+
+.skill-node.available {
+  border-color: rgba(255, 208, 119, 0.52);
+}
+
+.skill-node.unlocked {
+  background: linear-gradient(180deg, rgba(247, 207, 114, 0.24), rgba(247, 207, 114, 0.08));
+  border-color: rgba(247, 207, 114, 0.9);
+}
+
+.skill-node span {
+  display: block;
+  margin-top: 6px;
+  color: #c2cede;
+  font-size: 0.86rem;
+}
+
+.loading-overlay {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: rgba(5, 8, 15, 0.86);
+  text-align: center;
+}
+
+.mobile-controls {
+  position: absolute;
+  inset: auto 0 0 0;
+   z-index: 4;
+  display: none;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding: 18px;
+  pointer-events: none;
+}
+
+.joystick,
+.touch-skill {
+  pointer-events: auto;
+}
+
+.joystick {
+  width: 108px;
+  height: 108px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.09);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  position: relative;
+}
+
+.joystick-knob {
+  position: absolute;
+  left: 32px;
+  top: 32px;
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  background: rgba(247, 207, 114, 0.9);
+}
+
+.mobile-actions {
+  width: min(48vw, 220px);
+  justify-content: flex-end;
+}
+
+.touch-skill {
+  min-width: 82px;
+  min-height: 52px;
+}
+
+.touch-skill.primary {
+  background: linear-gradient(180deg, #f39fff, #8f47c7);
+  color: white;
+}
+
+@media (max-width: 900px) {
+  .app-shell {
+    padding: 0;
+  }
+
+  .game-frame {
+    width: 100vw;
+    height: 100vh;
+    border-radius: 0;
+  }
+
+  .hud-layer {
+    padding: 10px;
+  }
+
+  .hud-top-row,
+  .hud-bottom-row,
+  .inventory-layout,
+  .campfire-layout {
+    flex-direction: column;
+    display: flex;
+  }
+
+  .status-card {
+    min-width: 0;
+  }
+
+  .top-actions {
+    display: flex;
+    justify-content: flex-end;
+  }
+
+  .top-actions .action-button {
+    padding: 9px 12px;
+  }
+
+  .meta-card,
+  .loot-card,
+  .hotbar-card {
+    display: none;
+  }
+
+  .mobile-controls {
+    display: flex;
+  }
+
+  .modal-backdrop {
+    padding: 0;
+  }
+
+  .modal-card {
+    width: 100vw;
+    max-height: 100vh;
+    border-radius: 22px 22px 0 0;
+    align-self: end;
+  }
+
+  .skill-tree-board {
+    min-height: 760px;
+  }
+
+  .skill-node {
+    width: 160px;
+  }
+}

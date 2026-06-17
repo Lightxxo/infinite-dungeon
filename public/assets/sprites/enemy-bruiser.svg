@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="64" viewBox="0 0 256 64">
+  <defs>
+    <g id="bruiser-core">
+      <ellipse cx="32" cy="47" rx="15" ry="8" fill="#000" opacity="0.22"/>
+      <path d="M20 26 L32 18 L44 26 L44 40 L32 46 L20 40 Z" fill="#6e2e27"/>
+      <path d="M23 24 L32 19 L41 24 L41 33 L32 38 L23 33 Z" fill="#b44e3f"/>
+      <circle cx="32" cy="19" r="8" fill="#8e7f6e"/>
+      <path d="M24 15 L30 12 L39 15 L38 21 L25 21 Z" fill="#d8cab0"/>
+    </g>
+    <g id="bruiser-legs-a"><path d="M24 40 L19 48 L25 51 L30 42 Z" fill="#3a2120"/><path d="M40 40 L34 42 L39 51 L45 48 Z" fill="#3a2120"/></g>
+    <g id="bruiser-legs-b"><path d="M23 39 L18 47 L24 52 L31 42 Z" fill="#3a2120"/><path d="M41 40 L37 42 L42 50 L47 46 Z" fill="#3a2120"/></g>
+    <g id="bruiser-arms-idle"><path d="M21 24 L15 31 L20 35 L27 27 Z" fill="#8e7f6e"/><path d="M43 24 L49 31 L44 35 L37 27 Z" fill="#8e7f6e"/></g>
+    <g id="bruiser-arms-attack-a"><path d="M20 23 L13 26 L14 33 L21 30 Z" fill="#8e7f6e"/><path d="M43 23 L48 29 L44 34 L37 27 Z" fill="#8e7f6e"/></g>
+    <g id="bruiser-arms-attack-b"><path d="M18 24 L12 29 L14 35 L22 31 Z" fill="#8e7f6e"/><path d="M44 24 L48 29 L44 34 L37 28 Z" fill="#8e7f6e"/></g>
+    <g id="bruiser-blade-idle"><path d="M45 29 L55 22 L57 28 L47 34 Z" fill="#d3d7dc"/></g>
+    <g id="bruiser-blade-a"><path d="M45 28 L58 14 L61 18 L48 34 Z" fill="#e7ebef"/></g>
+    <g id="bruiser-blade-b"><path d="M46 26 L59 19 L61 24 L48 33 Z" fill="#e7ebef"/></g>
+  </defs>
+  <g transform="translate(0 0)"><use href="#bruiser-core"/><use href="#bruiser-legs-a"/><use href="#bruiser-arms-idle"/><use href="#bruiser-blade-idle"/></g>
+  <g transform="translate(64 0)"><use href="#bruiser-core"/><use href="#bruiser-legs-b"/><use href="#bruiser-arms-idle"/><use href="#bruiser-blade-idle"/></g>
+  <g transform="translate(128 0)"><use href="#bruiser-core"/><use href="#bruiser-legs-a"/><use href="#bruiser-arms-attack-a"/><use href="#bruiser-blade-a"/></g>
+  <g transform="translate(192 0)"><use href="#bruiser-core"/><use href="#bruiser-legs-a"/><use href="#bruiser-arms-attack-b"/><use href="#bruiser-blade-b"/></g>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="64" viewBox="0 0 256 64">
+  <defs>
+    <g id="bulwark-core">
+      <ellipse cx="32" cy="48" rx="17" ry="9" fill="#000" opacity="0.24"/>
+      <path d="M17 27 L32 17 L47 27 L46 43 L32 49 L18 43 Z" fill="#5b4a40"/>
+      <path d="M21 23 L32 18 L43 23 L43 35 L32 40 L21 35 Z" fill="#9f7f69"/>
+      <circle cx="32" cy="18" r="8" fill="#b49a82"/>
+      <path d="M23 13 L31 10 L39 13 L38 19 L24 19 Z" fill="#d8ccb8"/>
+    </g>
+    <g id="bulwark-legs-a"><path d="M23 42 L18 50 L24 54 L30 44 Z" fill="#2f2723"/><path d="M41 42 L34 44 L39 54 L46 50 Z" fill="#2f2723"/></g>
+    <g id="bulwark-legs-b"><path d="M23 41 L17 49 L24 54 L31 44 Z" fill="#2f2723"/><path d="M41 41 L36 44 L42 53 L48 48 Z" fill="#2f2723"/></g>
+    <g id="bulwark-arms-idle"><path d="M21 24 L15 33 L20 37 L27 28 Z" fill="#b49a82"/><path d="M43 24 L49 33 L44 37 L37 28 Z" fill="#b49a82"/></g>
+    <g id="bulwark-arms-attack-a"><path d="M21 24 L16 31 L21 36 L27 29 Z" fill="#b49a82"/><path d="M42 24 L50 27 L46 37 L37 28 Z" fill="#b49a82"/></g>
+    <g id="bulwark-arms-attack-b"><path d="M21 23 L16 30 L21 36 L27 29 Z" fill="#b49a82"/><path d="M42 22 L52 24 L47 36 L37 28 Z" fill="#b49a82"/></g>
+    <g id="bulwark-shield-a"><path d="M6 18 L18 14 L20 47 L7 51 Z" fill="#cab7a2"/><path d="M8 21 L16 18 L17 45 L9 47 Z" fill="#746050"/></g>
+    <g id="bulwark-shield-b"><path d="M6 18 L18 14 L20 47 L7 51 Z" fill="#cab7a2"/><path d="M8 21 L16 18 L17 45 L9 47 Z" fill="#746050"/></g>
+    <g id="bulwark-shield-raise-a"><path d="M17 16 L21 13 L23 50 L16 52 Z" fill="#e6d8c8"/></g>
+    <g id="bulwark-shield-raise-b"><path d="M17 14 L21 12 L24 49 L16 52 Z" fill="#e6d8c8"/></g>
+  </defs>
+  <g transform="translate(0 0)"><use href="#bulwark-core"/><use href="#bulwark-legs-a"/><use href="#bulwark-arms-idle"/><use href="#bulwark-shield-a"/></g>
+  <g transform="translate(64 0)"><use href="#bulwark-core"/><use href="#bulwark-legs-b"/><use href="#bulwark-arms-idle"/><use href="#bulwark-shield-b"/></g>
+  <g transform="translate(128 0)"><use href="#bulwark-core"/><use href="#bulwark-legs-a"/><use href="#bulwark-arms-attack-a"/><use href="#bulwark-shield-raise-a"/></g>
+  <g transform="translate(192 0)"><use href="#bulwark-core"/><use href="#bulwark-legs-a"/><use href="#bulwark-arms-attack-b"/><use href="#bulwark-shield-raise-b"/></g>
+</svg>
